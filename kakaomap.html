@@ -1,0 +1,31 @@
+<html>
+<head>
+  <title>KakaoMap Shorten Link Test</title>
+</head>
+<body>
+  <div>
+    <a href='https://kko.kakao.com/IlCBsp0jun'>Direct Link</a>
+  </div>
+  <div>
+    <a href='https://kko.kakao.com/IlCBsp0jun' target='_blank'>New Tab Link</a>
+  </div>
+  <div>
+    <button type='button' onclick='goToKakaoDirect();'>Button Direct Link</button>
+  </div>
+  <div>
+    <button type='button' onclick='goToKakaoNewTab();'>Button New Tab Link</button>
+  </div>
+
+  <script type="text/javascript">
+    function goToKakaoDirect() {
+      const url = 'https://kko.kakao.com/IlCBsp0jun';
+      window.location.href = url;
+    }
+
+    function goToKakaoNewTab() {
+      const url = 'https://kko.kakao.com/IlCBsp0jun';
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
